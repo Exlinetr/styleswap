@@ -1,5 +1,17 @@
 {
-  "app_Version":1.0,
-  "force_update":false,
-  "onboard_sub":true
+  "app_Version": 1.0,
+  "force_update": false,
+  "onboard_sub": true,
+  "ai_model": {
+    "owner": "google",
+    "name": "nano-banana-3",
+    "image_field": "image_input",
+    "image_is_list": true,
+    "input": {
+      "resolution": "1K",
+      "aspect_ratio": "match_input_image",
+      "output_format": "jpg",
+      "thinking_level": "medium"
+    }
+  }
 }

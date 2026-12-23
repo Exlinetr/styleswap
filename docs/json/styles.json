@@ -1,9 +1,14 @@
 {
+  "version": 2,
   "colors": [
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/snow_white.jpg",
       "value": "Snow White",
-      "name": { "en": "Snow White", "tr": "Kar Beyazı", "de": "Schneeweiß" }
+      "name": {
+        "en": "Snow White",
+        "tr": "Kar Beyazı",
+        "de": "Schneeweiß"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/soft_black.jpg",
@@ -35,7 +40,11 @@
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/silver_grey.jpg",
       "value": "Silver Grey",
-      "name": { "en": "Silver Grey", "tr": "Gümüş Gri", "de": "Silbergrau" }
+      "name": {
+        "en": "Silver Grey",
+        "tr": "Gümüş Gri",
+        "de": "Silbergrau"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/dark_chocolate_brown.jpg",
@@ -49,17 +58,29 @@
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/beige_blonde.jpg",
       "value": "Beige Blonde",
-      "name": { "en": "Beige Blonde", "tr": "Bej Sarı", "de": "Beigeblond" }
+      "name": {
+        "en": "Beige Blonde",
+        "tr": "Bej Sarı",
+        "de": "Beigeblond"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/medium_brown.jpg",
       "value": "Medium Brown",
-      "name": { "en": "Medium Brown", "tr": "Orta Kahve", "de": "Mittelbraun" }
+      "name": {
+        "en": "Medium Brown",
+        "tr": "Orta Kahve",
+        "de": "Mittelbraun"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/sandy_blonde.jpg",
       "value": "Sandy Blonde",
-      "name": { "en": "Sandy Blonde", "tr": "Kum Sarısı", "de": "Sandblond" }
+      "name": {
+        "en": "Sandy Blonde",
+        "tr": "Kum Sarısı",
+        "de": "Sandblond"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/chestnut_brown.jpg",
@@ -73,17 +94,29 @@
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/honey_blonde.jpg",
       "value": "Honey Blonde",
-      "name": { "en": "Honey Blonde", "tr": "Bal Sarısı", "de": "Honigblond" }
+      "name": {
+        "en": "Honey Blonde",
+        "tr": "Bal Sarısı",
+        "de": "Honigblond"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/auburn.jpg",
       "value": "Auburn",
-      "name": { "en": "Auburn", "tr": "Kızıl Kahve", "de": "Auburn" }
+      "name": {
+        "en": "Auburn",
+        "tr": "Kızıl Kahve",
+        "de": "Auburn"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/golden_blonde.jpg",
       "value": "Golden Blonde",
-      "name": { "en": "Golden Blonde", "tr": "Altın Sarısı", "de": "Goldblond" }
+      "name": {
+        "en": "Golden Blonde",
+        "tr": "Altın Sarısı",
+        "de": "Goldblond"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/deep_burgundy.jpg",
@@ -106,7 +139,11 @@
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/copper_red.jpg",
       "value": "Copper Red",
-      "name": { "en": "Copper Red", "tr": "Bakır Kızıl", "de": "Kupferrot" }
+      "name": {
+        "en": "Copper Red",
+        "tr": "Bakır Kızıl",
+        "de": "Kupferrot"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/light_golden_brown.jpg",
@@ -120,7 +157,11 @@
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/ginger_red.jpg",
       "value": "Ginger Red",
-      "name": { "en": "Ginger Red", "tr": "Zencefil Kızılı", "de": "Ingwerrot" }
+      "name": {
+        "en": "Ginger Red",
+        "tr": "Zencefil Kızılı",
+        "de": "Ingwerrot"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/light_ash_brown.jpg",
@@ -143,22 +184,36 @@
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/dark_dirty_blonde.jpg",
       "value": "Dark/Dirty Blonde",
-      "name": { "en": "Dark Blonde", "tr": "Koyu Kumral", "de": "Dunkelblond" }
+      "name": {
+        "en": "Dark Blonde",
+        "tr": "Koyu Kumral",
+        "de": "Dunkelblond"
+      }
     },
     {
       "image": "https://exlinetr.github.io/styleswap/images/colors/ash_blonde.jpg",
       "value": "Ash Blonde",
-      "name": { "en": "Ash Blonde", "tr": "Küllü Sarı", "de": "Aschblond" }
+      "name": {
+        "en": "Ash Blonde",
+        "tr": "Küllü Sarı",
+        "de": "Aschblond"
+      }
+    },
+    {
+      "image": "https://exlinetr.github.io/styleswap/images/colors/jet_black.jpg",
+      "value": "Jet Black",
+      "name": {
+        "en": "Jet Black",
+        "tr": "Gece Siyahı",
+        "de": "Tiefschwarz"
+      }
     }
   ],
-  "prompt_helper": {
-    "negative_style": "Modify ONLY the silhouette and structure of the hair. Do not introduce new colors; preserve the base tone from the original image. Ensure 1:1 facial identity mapping.",
-    "change_hair_color": "Change hair color to {{color}}, preserve original hairstyle and cut, keep natural hair texture, realistic lighting, highly detailed, seamless blend."
-  },
   "female": [
     {
+      "id": "pixie_cut",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/pixie_cut.jpg",
-      "prompt": "A textured, short pixie haircut with tapered sides. Change only the style, preserving the original face and color.",
+      "prompt": "Change the hairstyle to a short textured pixie cut with tapered sides. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Pixie Cut",
         "tr": "Pixie Kesim",
@@ -166,8 +221,9 @@
       }
     },
     {
+      "id": "blunt_bob",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/bob_cut.jpg",
-      "prompt": "A sharp, chin-length straight bob cut. Keep the original hair color, face, and background exactly the same.",
+      "prompt": "Change the hairstyle to a sharp, chin-length, blunt straight bob with a centre part and no bangs. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Blunt Bob",
         "tr": "Küt Bob",
@@ -175,71 +231,79 @@
       }
     },
     {
+      "id": "layered_long_cut",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/layered_long_cut.jpg",
-      "prompt": "Long hair with heavy face-framing layers and V-cut ends. Maintain the woman's identity and original hair color.",
+      "prompt": "Change the hairstyle to long hair with heavy face-framing layers and V-cut ends. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Layered Long Cut",
         "tr": "Katlı Uzun Kesim",
-        "de": "Gestufter Mittellang"
+        "de": "Langer Stufenschnitt"
       }
     },
     {
+      "id": "curtain_bangs",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/curtain_bangs.jpg",
-      "prompt": "Long hair with soft curtain bangs and voluminous layers. Ensure the woman's facial features remain 100% identical.",
+      "prompt": "Change the hairstyle to long layered hair with soft curtain bangs parted in the middle. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Curtain Bangs",
-        "tr": "Perde Kahkül (Curtain Bangs)",
-        "de": "Welliger Lob"
+        "tr": "Perde Kâkül",
+        "de": "Curtain Bangs"
       }
     },
     {
+      "id": "blunt_bangs",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/blunt_nangs.jpg",
-      "prompt": "Straight long hair with thick, blunt-cut eyebrow-level bangs. Only modify the hair shape, keeping the original color.",
+      "prompt": "Change the hairstyle to long straight hair with thick, blunt-cut, eyebrow-level bangs. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Blunt Bangs",
-        "tr": "Küt Patlamalar (Blunt Bangs)",
-        "de": "Stumpfe Haare"
+        "tr": "Küt Kâkül",
+        "de": "Gerader Pony"
       }
     },
     {
+      "id": "shoulder_length_lob",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/shoulder_length_lob.jpg",
-      "prompt": "A textured, shoulder-length long bob (Lob). The face, background, and hair color must remain untouched.",
+      "prompt": "Change the hairstyle to a textured, shoulder-length long bob (lob). Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Shoulder Length Lob",
         "tr": "Omuz Boyu Lob",
-        "de": "Schulterlanges Lob"
+        "de": "Schulterlanger Lob"
       }
     },
     {
+      "id": "asymmetrical_cut",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/asymmetrical_cut.jpg",
-      "prompt": "A modern asymmetrical haircut, shorter on one side and longer on the other. Preserve the original photo's identity.",
+      "prompt": "Change the hairstyle to a modern asymmetrical bob, clearly shorter on one side and longer on the other. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Asymmetrical Cut",
         "tr": "Asimetrik Kesim",
-        "de": "Asymmetrischer Kurzhaarschnitt"
+        "de": "Asymmetrischer Schnitt"
       }
     },
     {
+      "id": "wolf_cut",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/wolf_cut.jpg",
-      "prompt": "A trendy wolf cut with shaggy layers and a messy fringe. Keep the woman's face and original hair color constant.",
+      "prompt": "Change the hairstyle to a wolf cut with shaggy layers and a messy fringe. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Wolf Cut",
-        "tr": "Düz Perçemli Uzun Kesim",
+        "tr": "Wolf Cut",
         "de": "Wolf Cut"
       }
     },
     {
+      "id": "sleek_ponytail",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/tightly_gathered_ponytail.jpg",
-      "prompt": "A high, sleek ponytail pulled back tightly. Change only the hair arrangement, maintaining the facial structure.",
+      "prompt": "Change the hairstyle to a high, sleek ponytail pulled back tightly. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
-        "en": "Tightly Gathered Ponytail",
-        "tr": "Sıkı Toplanmış At Kuyruğu",
-        "de": "Tight Ponytail"
+        "en": "Sleek High Ponytail",
+        "tr": "Sıkı At Kuyruğu",
+        "de": "Hoher Pferdeschwanz"
       }
     },
     {
+      "id": "water_waves",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/water_waves.jpg",
-      "prompt": "Deep, permanent-style water waves with consistent texture throughout. Do not alter the face or the background.",
+      "prompt": "Change the hairstyle to long hair in deep, uniform, glossy water waves. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Water Waves",
         "tr": "Su Dalgası",
@@ -247,28 +311,361 @@
       }
     },
     {
+      "id": "shag_cut",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/shag_cut.jpg",
-      "prompt": "A vintage-style shag haircut with choppy layers and volume at the crown. Keep the original hair color and face.",
+      "prompt": "Change the hairstyle to a vintage-style, mid-length shag haircut with choppy layers and volume at the crown. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Shag Cut",
-        "tr": "Kıvırcık Kesim",
-        "de": "Kurzhaarschnitt"
+        "tr": "Shag Kesim",
+        "de": "Shag Cut"
       }
     },
     {
-      "image": "https://exlinetr.github.io/styleswap/images/colors/jet_black.jpg",
-      "value": "Jet Black",
-      "name": { "en": "Jet Black", "tr": "Gece Siyahı", "de": "Tiefschwarz" }
-    },
-    {
+      "id": "buzz_cut",
       "image": "https://exlinetr.github.io/styleswap/images/styles/female/buzz_cut.jpg",
-      "prompt": "A very short, uniform buzz cut. The woman's face, eyes, and background must remain exactly as in the source photo.",
+      "prompt": "Change the hairstyle to a very short, uniform buzz cut. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
       "name": {
         "en": "Short Buzz Cut",
-        "tr": "Kısa Buzz Kesim",
+        "tr": "Çok Kısa Kesim",
         "de": "Kurzer Buzz Cut"
+      }
+    },
+    {
+      "id": "wavy_bangs",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/wavy_bangs.jpg",
+      "prompt": "Change the hairstyle to voluminous beach waves with thick blunt bangs and a messy yet stylish texture. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Wavy Bangs",
+        "tr": "Dalgalı ve Kâküllü",
+        "de": "Wellen mit Pony"
+      }
+    },
+    {
+      "id": "butterfly_cut",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/butterfly_cut.jpg",
+      "prompt": "Change the hairstyle to a butterfly cut: long hair with shorter, voluminous, blown-out face-framing layers flicked outward. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Butterfly Cut",
+        "tr": "Kelebek Kesim",
+        "de": "Butterfly Cut"
+      }
+    },
+    {
+      "id": "hime_cut",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/hime_cut.jpg",
+      "prompt": "Change the hairstyle to a hime cut: long straight hair with blunt bangs and blunt cheek-length sidelocks. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Hime Cut",
+        "tr": "Hime Kesim",
+        "de": "Hime Cut"
+      }
+    },
+    {
+      "id": "french_bob",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/french_bob.jpg",
+      "prompt": "Change the hairstyle to a French bob: a jaw-length, slightly wavy bob with short bangs. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "French Bob",
+        "tr": "Fransız Bob",
+        "de": "Französischer Bob"
+      }
+    },
+    {
+      "id": "bixie_cut",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/bixie_cut.jpg",
+      "prompt": "Change the hairstyle to a bixie cut: a short layered cut between a bob and a pixie. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Bixie Cut",
+        "tr": "Bixie Kesim",
+        "de": "Bixie Cut"
+      }
+    },
+    {
+      "id": "beach_waves",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/beach_waves.jpg",
+      "prompt": "Change the hairstyle to long, loose, natural beach waves with a centre part and no bangs. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Beach Waves",
+        "tr": "Plaj Dalgası",
+        "de": "Beach Waves"
+      }
+    },
+    {
+      "id": "sleek_straight",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/sleek_straight.jpg",
+      "prompt": "Change the hairstyle to very long, perfectly sleek, straight, glossy hair with a centre part. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Sleek Straight",
+        "tr": "İpeksi Düz",
+        "de": "Glatt und lang"
+      }
+    },
+    {
+      "id": "voluminous_curls",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/voluminous_curls.jpg",
+      "prompt": "Change the hairstyle to voluminous, defined, shoulder-length spiral curls. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Voluminous Curls",
+        "tr": "Hacimli Bukleler",
+        "de": "Voluminöse Locken"
+      }
+    },
+    {
+      "id": "afro",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/afro.jpg",
+      "prompt": "Change the hairstyle to a full, round natural afro. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Afro",
+        "tr": "Afro",
+        "de": "Afro"
+      }
+    },
+    {
+      "id": "box_braids",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/box_braids.jpg",
+      "prompt": "Change the hairstyle to long box braids falling over the shoulders. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Box Braids",
+        "tr": "Box Braids Örgü",
+        "de": "Box Braids"
+      }
+    },
+    {
+      "id": "sleek_low_bun",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/sleek_low_bun.jpg",
+      "prompt": "Change the hairstyle to a sleek low bun at the nape with a clean centre part. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Sleek Low Bun",
+        "tr": "Alçak Topuz",
+        "de": "Tiefer Dutt"
+      }
+    },
+    {
+      "id": "messy_bun",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/messy_bun.jpg",
+      "prompt": "Change the hairstyle to a messy top bun with loose face-framing strands. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Messy Bun",
+        "tr": "Dağınık Topuz",
+        "de": "Lockerer Dutt"
+      }
+    },
+    {
+      "id": "half_up",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/half_up.jpg",
+      "prompt": "Change the hairstyle to a half-up half-down hairstyle, the top section tied at the crown and long wavy lengths down. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Half-Up Half-Down",
+        "tr": "Yarım Toplu",
+        "de": "Halboffen"
+      }
+    },
+    {
+      "id": "side_braid",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/side_braid.jpg",
+      "prompt": "Change the hairstyle to a long, loose side braid resting over one shoulder. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Side Braid",
+        "tr": "Yan Örgü",
+        "de": "Seitlicher Zopf"
+      }
+    },
+    {
+      "id": "wispy_bangs",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/female/wispy_bangs.jpg",
+      "prompt": "Change the hairstyle to long hair with light, airy, see-through wispy bangs. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Wispy Bangs",
+        "tr": "Seyrek Kâkül",
+        "de": "Fransiger Pony"
       }
     }
   ],
-  "male": []
+  "male": [
+    {
+      "id": "buzz_cut",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/buzz_cut.jpg",
+      "prompt": "Change the hairstyle to a very short, uniform buzz cut. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Buzz Cut",
+        "tr": "Üç Numara",
+        "de": "Buzz Cut"
+      }
+    },
+    {
+      "id": "crew_cut",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/crew_cut.jpg",
+      "prompt": "Change the hairstyle to a classic crew cut with short sides and a slightly longer top. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Crew Cut",
+        "tr": "Asker Tıraşı",
+        "de": "Crew Cut"
+      }
+    },
+    {
+      "id": "skin_fade",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/skin_fade.jpg",
+      "prompt": "Change the hairstyle to a high skin fade with a short textured top. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "High Skin Fade",
+        "tr": "Sıfır Fade",
+        "de": "High Skin Fade"
+      }
+    },
+    {
+      "id": "textured_crop",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/textured_crop.jpg",
+      "prompt": "Change the hairstyle to a textured crop with a short choppy fringe and faded sides. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Textured Crop",
+        "tr": "Dokulu Crop",
+        "de": "Textured Crop"
+      }
+    },
+    {
+      "id": "side_part",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/side_part.jpg",
+      "prompt": "Change the hairstyle to a classic, neat, medium-length side part. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Side Part",
+        "tr": "Yandan Ayrık",
+        "de": "Seitenscheitel"
+      }
+    },
+    {
+      "id": "slick_back",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/slick_back.jpg",
+      "prompt": "Change the hairstyle to medium-length, glossy, slicked-back hair. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Slicked Back",
+        "tr": "Geriye Taralı",
+        "de": "Zurückgekämmt"
+      }
+    },
+    {
+      "id": "pompadour",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/pompadour.jpg",
+      "prompt": "Change the hairstyle to a voluminous pompadour with short sides. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Pompadour",
+        "tr": "Pompadour",
+        "de": "Pompadour"
+      }
+    },
+    {
+      "id": "quiff",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/quiff.jpg",
+      "prompt": "Change the hairstyle to a modern textured quiff brushed up and forward, with short sides. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Textured Quiff",
+        "tr": "Dokulu Quiff",
+        "de": "Textured Quiff"
+      }
+    },
+    {
+      "id": "undercut",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/undercut.jpg",
+      "prompt": "Change the hairstyle to a disconnected undercut with shaved sides and a long top swept to one side. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Undercut",
+        "tr": "Undercut",
+        "de": "Undercut"
+      }
+    },
+    {
+      "id": "middle_part",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/middle_part.jpg",
+      "prompt": "Change the hairstyle to a 90s curtain hairstyle: medium-length hair with a middle part falling on both sides of the forehead. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Middle Part",
+        "tr": "Ortadan Ayrık",
+        "de": "Mittelscheitel"
+      }
+    },
+    {
+      "id": "messy_fringe",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/messy_fringe.jpg",
+      "prompt": "Change the hairstyle to a messy, textured, medium-length fringe falling over the forehead. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Messy Fringe",
+        "tr": "Dağınık Kâkül",
+        "de": "Lässiger Pony"
+      }
+    },
+    {
+      "id": "modern_mullet",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/modern_mullet.jpg",
+      "prompt": "Change the hairstyle to a modern mullet with short faded sides, a textured top and longer hair at the back of the neck. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Modern Mullet",
+        "tr": "Modern Mullet",
+        "de": "Moderner Mullet"
+      }
+    },
+    {
+      "id": "curly_fade",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/curly_fade.jpg",
+      "prompt": "Change the hairstyle to a natural curly top with faded sides. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Curly Top Fade",
+        "tr": "Kıvırcık Üst, Fade",
+        "de": "Locken mit Fade"
+      }
+    },
+    {
+      "id": "man_bun",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/man_bun.jpg",
+      "prompt": "Change the hairstyle to a man bun: long hair pulled back and tied in a bun at the crown. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Man Bun",
+        "tr": "Erkek Topuzu",
+        "de": "Man Bun"
+      }
+    },
+    {
+      "id": "long_layers",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/long_layers.jpg",
+      "prompt": "Change the hairstyle to long, layered, shoulder-length hair. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Long Layers",
+        "tr": "Uzun Katlı",
+        "de": "Lang und gestuft"
+      }
+    },
+    {
+      "id": "short_afro",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/short_afro.jpg",
+      "prompt": "Change the hairstyle to a short, rounded natural afro. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Short Afro",
+        "tr": "Kısa Afro",
+        "de": "Kurzer Afro"
+      }
+    },
+    {
+      "id": "cornrows",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/cornrows.jpg",
+      "prompt": "Change the hairstyle to neat cornrow braids going straight back. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Cornrows",
+        "tr": "Cornrows Örgü",
+        "de": "Cornrows"
+      }
+    },
+    {
+      "id": "dreadlocks",
+      "image": "https://exlinetr.github.io/styleswap/images/styles/male/dreadlocks.jpg",
+      "prompt": "Change the hairstyle to shoulder-length dreadlocks. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Photorealistic result with natural hair texture and a realistic hairline.",
+      "name": {
+        "en": "Dreadlocks",
+        "tr": "Rasta",
+        "de": "Dreadlocks"
+      }
+    }
+  ],
+  "prompt_helper": {
+    "change_hair_color": "Change only the hair color to {{color}}. Preserve the original hairstyle, cut and length. Keep the person's face, identity, skin, expression, clothing, pose and background exactly as in the original photo. Natural hair texture, realistic lighting, seamless blend.",
+    "change_hair_color_with_style": "Also change the hair color to {{color}}, evenly from roots to ends, with natural texture and realistic lighting.",
+    "keep_hair_color": "Keep the original hair color unchanged."
+  }
 }
